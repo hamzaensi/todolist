@@ -11,5 +11,10 @@ import { TaskComponent } from "./task/task.component";
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'todolist';
+  tasks = [
+{ title: 'Learn Angular', done: false },
+{ title: 'Build ToDoList App', done: false },
+{ title: 'Celebrate!', done: true }
+];
+
 }

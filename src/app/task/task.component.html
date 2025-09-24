@@ -1,4 +1,21 @@
-<h3>{{ taskTitle }}</h3>
-<p>Status: {{ isDone ? 'Completed' : 'Pending' }}</p>
+<h3 [ngStyle]="{ 
+    'font-weight': isDone ? '700' : '400', 
+    'opacity': isDone ? '0.7' : '1' ,
+    'color': isDone ? 'green' : 'red' ,
+    'text-decoration': isDone ? 'line-through' : 'none' ,
+  }">
+    {{ taskTitle }}
+</h3>
+
+
+@if (!isDone) {
+<p style="color: red;"> This task is not done yet!</p>
+
+} @else {
+<p style="color: green;"> Task completed!</p>
+}
+
 
 <button (click)="markAsDone()">Mark as Done</button>
+
+<hr>

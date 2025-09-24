@@ -1,7 +1,2 @@
-<app-task></app-task>
-<hr>
-<app-task></app-task>
-<hr>
-<app-task></app-task>
-<hr>
-<app-task></app-task>
+<h2>My ToDo List</h2>
+<app-task *ngFor="let t of tasks" [taskTitle]="t.title" [isDone]="t.done"></ app-task>
