@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <meta name="description" content="Simple Todo List app">
+    <link rel="icon" href="data:,">
+    <style>
+        :root {
+            color-scheme: light dark;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            margin: 0 0 1rem;
+            font-size: 2rem;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Todo List Hamza</h1>
+        <form id="todo-form" autocomplete="off">
+            <input id="todo-input" type="text" placeholder="Add a new task..." aria-label="New task" required>
+            <button type="submit">Add</button>
+        </form>
+        <ul id="todo-list" aria-live="polite" aria-label="Todo list"></ul>
+        <div style="margin-top: 1rem;">
+            <button id="clear-completed" type="button">Clear completed</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
