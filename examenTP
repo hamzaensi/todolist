@@ -1,0 +1,20 @@
+Task 1 – Change Task Color
+Objectif : Modifier la couleur du titre d'une tâche.
+- Ajouter un bouton Change Color.
+- Au clic, changer la couleur du titre.
+- Alterner entre le vert et le bleu.
+
+ 
+Task 2 – Toggle Button
+Objectif : Transformer le bouton en bouton Toggle.
+- Remplacer Mark as Done par Done / Undo.
+- Au premier clic, marquer la tâche comme terminée.
+- Au deuxième clic, remettre la tâche à son état initial.
+- Changer le texte du bouton selon l'état.
+
+Task 3 – Hide / Show Task
+Objectif : Afficher ou masquer une tâche.
+- Ajouter un bouton Hide / Show.
+- Au clic sur Hide, masquer le titre et la description.
+- Au clic sur Show, les afficher de nouveau.
+
